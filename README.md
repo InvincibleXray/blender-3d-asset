@@ -2,7 +2,7 @@
 
 Open-source **Blender 5.3** 3D city scenes built step-by-step from `1 Blockout` → `8 Air/Lighting` using modular Python scripts.
 
-- **1-Click Final `.blend` Downloads:** [pdfpage.tools/3d](https://pdfpage.tools/3d) *(100% Free — plus free local browser PDF tools)*
+- **1-Click Final `.blend` Downloads:** [pdfpage.tools/3d/](https://pdfpage.tools/3d/) *(100% Free — plus free local browser PDF tools)*
 
 ---
 
