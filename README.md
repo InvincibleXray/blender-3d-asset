@@ -1,8 +1,24 @@
-# Blender Procedural 8-Layer Reels (Scenes + Python Code)
+# Blender Procedural 8-Layer Reels (Scenes + Code + Starter Guide Pack)
 
-Open-source **Blender 5.3** 3D city scenes built step-by-step from `1 Blockout` → `8 Air/Lighting` using modular Python scripts.
+Open-source **Blender 5.3** 3D city scenes built step-by-step from `1 Blockout` → `8 Air/Lighting` using modular Python scripts, plus the complete **AI 3D Starter Pack & Guidebook**.
 
-- **1-Click Final `.blend` Downloads:** [pdfpage.tools/3d/](https://pdfpage.tools/3d/) *(100% Free — plus free local browser PDF tools)*
+- **1-Click Web Downloads & Guide Vault:** [pdfpage.tools/3d/](https://pdfpage.tools/3d/) *(100% Free — zero logins or popups)*
+
+---
+
+## Complete AI 3D Guide & Starter Pack (`starter-pack/`)
+
+Everything behind how these 8-layer Blender 5.3 scenes and 9:16 transformation Reels are built — packaged as **2 PDFs + 1 full skills ZIP**:
+
+<img src="starter-pack/preview.png" alt="Antigravity x Blender 8-Layer Complete System Guide Cover" width="340" />
+
+| Pack Item | What's Inside | Download |
+|---|---|---|
+| **1. Complete 3D Reels Guidebook (PDF)** (`2.02 MB • 6 Pages`) | Illustrated manual covering prerequisites, 60-second skills install, the modular `config.py` + `l01..l08` architecture, real fixes, Visual Critic (`9.0/10+`) loop, and copy-paste prompts. | [`Antigravity_3D_Reels_Complete_Guide_Book.pdf`](starter-pack/Antigravity_3D_Reels_Complete_Guide_Book.pdf?raw=1) |
+| **2. Blender Skills & GitHub Repos (PDF)** (`0.29 MB • 1 Page`) | Clickable 1-page directory mapping every Blender skill module (`28` core Blender 5.3 skills, `blender-mcp`, camera cinematics, reference matching, `sculta`, `8layer-reel`, `reel-pro-playbook`) to its GitHub repo. | [`Blender_Skills_GitHub_Repos.pdf`](starter-pack/Blender_Skills_GitHub_Repos.pdf?raw=1) |
+| **3. Full Pipeline & 55+ Skills Pack (ZIP)** (`7.36 MB • 1,085 Files`) | Ready-to-unzip workspace (`START_HERE.md`, `AGENTS.md`, `.agents/skills.json`, Blender & HyperFrames pipeline docs, Prompts library, IG Auto-DM guide, `34` Blender skills, `10` UI-Motion/GSAP skills, `11` HyperFrames/SFX skills, `instagram-agent-skill`). | [`antigravity-3d-reels-skills-pack.zip`](starter-pack/antigravity-3d-reels-skills-pack.zip?raw=1) |
+
+- **Browse Full Folder:** [`starter-pack/`](starter-pack/) *(Unzip `antigravity-3d-reels-skills-pack.zip` into a new project folder and open with Antigravity, Claude Code, or Codex — `AGENTS.md` + `.agents/skills.json` auto-wire `./skills/` with zero path edits.)*
 
 ---
 
