@@ -1,87 +1,162 @@
-# Blender 5.3 Procedural 3D Reels — Scenes, Code & AI Starter Pack
+<div align="center">
 
-Procedural **Blender 5.3** 3D city scenes built stage-by-stage from grey blockout (`l01`) to weather, volumetrics, and lighting (`l08`), plus the complete **AI 3D Reels Beginner Guide & 55+ Skills Starter Pack**.
+# Blender 3D Reels &amp; AI Starter Pack
 
-- **1-Click Web Vault:** [pdfpage.tools/3d/](https://pdfpage.tools/3d/) *(3D Scenes)* &bull; [pdfpage.tools/3d/starter-pack/](https://pdfpage.tools/3d/starter-pack/) *(Guidebook & 55+ Skills Pack)*
-- **Instagram Reels:** [@sheru_cat_bhai](https://www.instagram.com/sheru_cat_bhai/)
+**Procedural Blender 5.3 city scenes built stage-by-stage (`l01` &rarr; `l08`) with Python and AI workflows.**
 
-Quick jump: [Starter Pack](#starter-pack--beginner-guide) &bull; [Scene Index](#procedural-3d-scenes) &bull; [Open & Rebuild](#how-to-open--rebuild-in-blender-53) &bull; [Repo Layout](#repository-structure)
+<p>
+  <a href="https://pdfpage.tools/3d/"><img src="https://img.shields.io/badge/Web_Vault-pdfpage.tools%2F3d-0f172a?style=for-the-badge" alt="Open Web Vault" /></a>
+  <a href="https://pdfpage.tools/3d/starter-pack/"><img src="https://img.shields.io/badge/Starter_Pack-Guide_%26_Skills-0d9488?style=for-the-badge" alt="Starter Pack Hub" /></a>
+  <a href="https://www.instagram.com/sheru_cat_bhai/"><img src="https://img.shields.io/badge/Reels-%40sheru__cat__bhai-e11d48?style=for-the-badge" alt="Instagram Reels" /></a>
+</p>
 
----
+<p>
+  <sub>
+    Blender 5.3+ &middot; <a href="LICENSE">MIT License</a> &nbsp;|&nbsp;
+    <a href="#3d-scene-gallery">3D Scene Gallery</a> &middot;
+    <a href="#ai-starter-pack">AI Starter Pack</a> &middot;
+    <a href="#quick-start">Quick Start</a>
+  </sub>
+</p>
 
-## Starter Pack & Beginner Guide
-
-Everything required to build an 8-stage 9:16 Blender 3D transformation Reel with Antigravity AI & Blender MCP — packaged inside [`starter-pack/`](starter-pack/):
-
-<img src="starter-pack/preview.png" alt="Antigravity x Blender 8-Stage Beginner Guide Cover" width="320" />
-
-| Resource | Details | Direct Download |
-|---|---|---|
-| **1. Beginner Guide (PDF)** (`1.52 MB • 8 Pages`) | Illustrated 8-page manual covering Antigravity + Blender MCP setup, project gallery checks, Stages `01–08` (`l01`→`l08`), 6 troubleshooting fixes, copy-paste prompts, and final pre-render QA. | [`Antigravity_3D_Reels_Beginner_Guide.pdf`](starter-pack/Antigravity_3D_Reels_Beginner_Guide.pdf?raw=1) |
-| **2. Blender Skills & Repos (PDF)** (`50 KB • 1 Page`) | Clickable 1-page directory linking `Core Blender 5.3 Pack (28 skills)`, `blender-mcp`, `blender-reference-match`, `blender-camera-cinematics`, custom studio upgrades, and `sculta`. | [`Blender_Skills_GitHub_Repos.pdf`](starter-pack/Blender_Skills_GitHub_Repos.pdf?raw=1) |
-| **3. Full Skills & Pipeline Pack (ZIP)** (`7.36 MB • 1,085 Files`) | Ready-to-unzip starter folder containing `START_HERE.md`, `AGENTS.md`, `.agents/skills.json`, Blender & HyperFrames pipeline docs, prompts library, IG automation guide, `34` Blender skills, `10` UI-Motion skills, and `11` HyperFrames/SFX skills. | [`antigravity-3d-reels-skills-pack.zip`](starter-pack/antigravity-3d-reels-skills-pack.zip?raw=1) |
-
-> **Quick Setup:** Unzip `antigravity-3d-reels-skills-pack.zip` into a fresh project folder and open it in Antigravity, Claude Code, or Codex — `AGENTS.md` and `.agents/skills.json` automatically discover all local `./skills/` modules with zero manual path edits.
+</div>
 
 ---
 
-## Procedural 3D Scenes
+## 3D Scene Gallery
 
-Every standalone `.blend` opens cleanly in **Blender 5.3+** with packed external assets (zero pink missing textures). Browse each project folder for the complete `l00`/`l01` → `l07`/`l08` stage files and Python scripts.
+Each standalone `.blend` opens cleanly in **Blender 5.3+** with packed assets (zero pink textures). Open any scene directory for individual progressive stage files (`l00`/`l01` &rarr; `l07`/`l08`) and Python scripts.
 
-| # | Scene | Style & Features | Standalone `.blend` Download | Full Code & Layers |
+<table>
+  <thead>
+    <tr>
+      <th width="33.3%" align="center">01 &middot; Golden Avenue</th>
+      <th width="33.3%" align="center">02 &middot; Neon Rain Alley</th>
+      <th width="33.3%" align="center">03 &middot; Brick Rain Alley</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" valign="top">
+        <a href="golden-avenue-pro/">
+          <img src="golden-avenue-pro/preview.png" width="225" alt="Golden Avenue — Sunlit 8-Layer Japanese Boulevard Render" />
+        </a>
+        <br /><br />
+        <strong>Sunlit Japanese Boulevard</strong><br />
+        <sub>8 layers (<code>l01&rarr;l08</code>) &middot; 14 packed sign textures</sub>
+        <br /><br />
+        <a href="golden-avenue-pro/scenes/golden-avenue-pro_l08_packed.blend?raw=1"><strong>Download <code>.blend</code> (1.35 MB)</strong></a><br />
+        <sub><a href="golden-avenue-pro/">Inspect Layers &amp; Python &rarr;</a></sub>
+      </td>
+      <td align="center" valign="top">
+        <a href="neon-alley-pro/">
+          <img src="neon-alley-pro/preview.png" width="225" alt="Neon Rain Alley — Cyberpunk Night &amp; Rain Render" />
+        </a>
+        <br /><br />
+        <strong>Cyberpunk Night Alley</strong><br />
+        <sub>8 layers (<code>l01&rarr;l08</code>) &middot; 100% procedural Cycles</sub>
+        <br /><br />
+        <a href="neon-alley-pro/scenes/neon-alley-pro_l08.blend?raw=1"><strong>Download <code>.blend</code> (1.61 MB)</strong></a><br />
+        <sub><a href="neon-alley-pro/">Inspect Layers &amp; Python &rarr;</a></sub>
+      </td>
+      <td align="center" valign="top">
+        <a href="brick-rain-alley/">
+          <img src="brick-rain-alley/preview.png" width="225" alt="Brick Rain Alley — Raycast Puddles &amp; Weather Render" />
+        </a>
+        <br /><br />
+        <strong>Moody Wet Brick Alley</strong><br />
+        <sub>Stages <code>l00&rarr;l07</code> &middot; Packed impact height map</sub>
+        <br /><br />
+        <a href="brick-rain-alley/scenes/brick-rain-alley_l07.blend?raw=1"><strong>Download <code>.blend</code> (7.40 MB)</strong></a><br />
+        <sub><a href="brick-rain-alley/">Inspect Layers &amp; Python &rarr;</a></sub>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<details>
+  <summary><strong>Scene breakdown, stage scripts &amp; build entrypoints</strong></summary>
+  <br />
+
+| Scene | Entrypoints | Stage Scripts (`layers/`) | `.blend` Stages (`scenes/`) | Notes |
 |---|---|---|---|---|
-| **01** | **Golden Avenue** | Sunlit 8-layer Japanese boulevard, 14 packed sign textures | [`golden-avenue-pro_l08_packed.blend`](golden-avenue-pro/scenes/golden-avenue-pro_l08_packed.blend?raw=1) (`1.35 MB`) | [`golden-avenue-pro/`](golden-avenue-pro/) |
-| **02** | **Neon Rain Alley** | 100% procedural night alley, neon signs, wet asphalt | [`neon-alley-pro_l08.blend`](neon-alley-pro/scenes/neon-alley-pro_l08.blend?raw=1) (`1.61 MB`) | [`neon-alley-pro/`](neon-alley-pro/) |
-| **03** | **Brick Rain Alley** | Raycast puddles, grime shaders, packed `M07_ImpactHeights` map | [`brick-rain-alley_l07.blend`](brick-rain-alley/scenes/brick-rain-alley_l07.blend?raw=1) (`7.40 MB`) | [`brick-rain-alley/`](brick-rain-alley/) |
+| **01 &middot; Golden Avenue** | [`config.py`](golden-avenue-pro/config.py) &middot; [`scene.py`](golden-avenue-pro/scene.py) | [`l01_blockout.py`](golden-avenue-pro/layers/l01_blockout.py) &rarr; [`l08_air.py`](golden-avenue-pro/layers/l08_air.py) | [`golden-avenue-pro/scenes/`](golden-avenue-pro/scenes/) (`l01`–`l08`) | Includes [`sign_textures.py`](golden-avenue-pro/sign_textures.py) + 14 packed signage PNGs |
+| **02 &middot; Neon Rain Alley** | [`config.py`](neon-alley-pro/config.py) &middot; [`scene.py`](neon-alley-pro/scene.py) | [`l01_blockout.py`](neon-alley-pro/layers/l01_blockout.py) &rarr; [`l08_air.py`](neon-alley-pro/layers/l08_air.py) | [`neon-alley-pro/scenes/`](neon-alley-pro/scenes/) (`l01`–`l08`) | 100% procedural shaders, neon signage, rain streaks &amp; wet asphalt |
+| **03 &middot; Brick Rain Alley** | [`config.py`](brick-rain-alley/config.py) &middot; [`scene.py`](brick-rain-alley/scene.py) | [`l00_toy_blockout.py`](brick-rain-alley/layers/l00_toy_blockout.py) &rarr; [`l07_rain.py`](brick-rain-alley/layers/l07_rain.py) | [`brick-rain-alley/scenes/`](brick-rain-alley/scenes/) (`l00`–`l07`) | Stage 7 is the full 3D Cycles file; reel color grading is post-processed |
 
-### 1. Golden Avenue — Sunlit Japanese Boulevard (`8 Layers`)
-
-![Golden Avenue — Final Layer 8 Preview](golden-avenue-pro/preview.png)
-
-- **Direct Download (`1.35 MB`, 14 Packed Textures):** [`golden-avenue-pro_l08_packed.blend`](golden-avenue-pro/scenes/golden-avenue-pro_l08_packed.blend?raw=1)
-- **Scripts & Stages:** [`golden-avenue-pro/config.py`](golden-avenue-pro/config.py) &bull; [`golden-avenue-pro/scene.py`](golden-avenue-pro/scene.py) &bull; [`golden-avenue-pro/layers/`](golden-avenue-pro/layers/) (`l01_blockout.py` → `l08_air.py`) &bull; [`golden-avenue-pro/scenes/`](golden-avenue-pro/scenes/) (`l01`–`l08`)
-
-### 2. Neon Rain Alley — Japanese Cyberpunk Night & Rain (`8 Layers`)
-
-![Neon Rain Alley — Final Layer 8 Preview](neon-alley-pro/preview.png)
-
-- **Direct Download (`1.61 MB`, 100% Procedural):** [`neon-alley-pro_l08.blend`](neon-alley-pro/scenes/neon-alley-pro_l08.blend?raw=1)
-- **Scripts & Stages:** [`neon-alley-pro/config.py`](neon-alley-pro/config.py) &bull; [`neon-alley-pro/scene.py`](neon-alley-pro/scene.py) &bull; [`neon-alley-pro/layers/`](neon-alley-pro/layers/) (`l01_blockout.py` → `l08_air.py`) &bull; [`neon-alley-pro/scenes/`](neon-alley-pro/scenes/) (`l01`–`l08`)
-
-### 3. Brick Rain Alley — Moody Rainy Alley Transformation (`Stage 00` → `Stage 07`)
-
-![Brick Rain Alley — Final Graded Preview](brick-rain-alley/preview.png)
-
-- **Direct Download (`7.40 MB`, Packed Impact Map):** [`brick-rain-alley_l07.blend`](brick-rain-alley/scenes/brick-rain-alley_l07.blend?raw=1) *(Complete Cycles 3D scene through Stage 7 Rain; Stage 8 grading is post-processing in the final reel)*
-- **Scripts & Stages:** [`brick-rain-alley/config.py`](brick-rain-alley/config.py) &bull; [`brick-rain-alley/scene.py`](brick-rain-alley/scene.py) &bull; [`brick-rain-alley/layers/`](brick-rain-alley/layers/) (`l00_toy_blockout.py` → `l07_rain.py`) &bull; [`brick-rain-alley/scenes/`](brick-rain-alley/scenes/) (`l00`–`l07`)
+</details>
 
 ---
 
-## How to Open & Rebuild in Blender 5.3+
+## AI Starter Pack
 
-1. Download any standalone `.blend` above and open it directly in **Blender 5.3+**.
-2. Press **`Z`** → choose **Material Preview** or **Rendered** (`Numpad 0` locks to the 9:16 Reel camera).
-3. To regenerate a specific stage cleanly from Python:
-   ```bash
-   blender -b --factory-startup -P golden-avenue-pro/scene.py -- --layer 8 --t 24.5 --preview
-   blender -b --factory-startup -P neon-alley-pro/scene.py -- --layer 8 --t 4.5 --preview
-   blender -b --factory-startup -P brick-rain-alley/scene.py -- --layer 7 --t 18.0 --preview
-   ```
+Everything required to build an 8-stage `9:16` Blender transformation reel inside **Antigravity**, **Claude Code**, or **Codex** via **Blender MCP** &mdash; packaged in [`starter-pack/`](starter-pack/).
+
+<table>
+  <tr>
+    <td width="220" align="center" valign="top">
+      <a href="starter-pack/">
+        <img src="starter-pack/preview.png" width="195" alt="Antigravity x Blender 8-Stage Beginner Guide Cover" />
+      </a>
+    </td>
+    <td valign="top">
+      <strong>Antigravity &times; Blender Workflow Kit</strong>
+      <br /><br />
+      <ul>
+        <li><strong>8-Page Visual Manual</strong> &mdash; MCP setup, stage <code>01&ndash;08</code> checklist, 6 troubleshooting fixes &amp; prompts.</li>
+        <li><strong>Curated Skills Directory</strong> &mdash; Clickable 1-page index of Blender 5.3 packs &amp; MCP repos.</li>
+        <li><strong>Turnkey Starter ZIP</strong> &mdash; Pre-wired <code>AGENTS.md</code>, <code>START_HERE.md</code>, pipeline guides &amp; <strong>68 skills</strong> (874 files).</li>
+      </ul>
+      <sub><strong>Quick Setup:</strong> Unzip <code>antigravity-3d-reels-skills-pack.zip</code> into a fresh folder and open it &mdash; local <code>./skills/</code> discovery loads automatically.</sub>
+      <br /><br />
+      <a href="https://pdfpage.tools/3d/starter-pack/"><strong>Open Web Starter Pack &rarr;</strong></a>
+    </td>
+  </tr>
+</table>
+
+| Resource | Included Contents | Direct Download |
+|---|---|---|
+| **Beginner Guide**<br /><sub>1.52 MB &middot; 8-Page PDF</sub> | Setup guide, stage `01–08` gallery QA checklist, 6 fixes &amp; prompts | [**Download PDF**](starter-pack/Antigravity_3D_Reels_Beginner_Guide.pdf?raw=1) |
+| **Skills &amp; Repos Directory**<br /><sub>50.4 KB &middot; 1-Page PDF</sub> | Clickable index for Blender 5.3 packs, `blender-mcp`, camera &amp; shader repos | [**Download PDF**](starter-pack/Blender_Skills_GitHub_Repos.pdf?raw=1) |
+| **Full Workflow Pack**<br /><sub>7.36 MB &middot; 874 Files (ZIP)</sub> | `START_HERE.md`, `AGENTS.md`, Blender &amp; HyperFrames pipelines + `68` skills | [**Download ZIP**](starter-pack/antigravity-3d-reels-skills-pack.zip?raw=1) |
 
 ---
 
-## Repository Structure
+## Quick Start
+
+1. **Open any standalone `.blend`** in **Blender 5.3+** (all external images and height maps are packed).
+2. **Switch viewport shading:** Press `Z` &rarr; **Material Preview** or **Rendered**, and press `Numpad 0` for the `9:16` Reel camera.
+3. **Prefer web downloads?** Use the ad-free 1-click download hub at **[pdfpage.tools/3d](https://pdfpage.tools/3d/)**.
+
+<details>
+  <summary><strong>CLI stage rebuild commands &amp; repository layout</strong></summary>
+  <br />
+
+Rebuild any layer cleanly from Blender headless CLI (`--factory-startup`):
+
+```bash
+blender -b --factory-startup -P golden-avenue-pro/scene.py -- --layer 8 --t 24.5 --preview
+blender -b --factory-startup -P neon-alley-pro/scene.py -- --layer 8 --t 4.5 --preview
+blender -b --factory-startup -P brick-rain-alley/scene.py -- --layer 7 --t 18.0 --preview
+```
 
 ```text
 blender-3d-asset/
 ├── starter-pack/
-│   ├── Antigravity_3D_Reels_Beginner_Guide.pdf   # 8-page visual guide (1.52 MB)
-│   ├── Blender_Skills_GitHub_Repos.pdf           # Curated 1-page GitHub links (50 KB)
-│   ├── antigravity-3d-reels-skills-pack.zip      # Complete 55+ skills starter archive (7.36 MB)
+│   ├── Antigravity_3D_Reels_Beginner_Guide.pdf   # 1.52 MB · 8-page illustrated guide
+│   ├── Blender_Skills_GitHub_Repos.pdf           # 50.4 KB · clickable repo directory
+│   ├── antigravity-3d-reels-skills-pack.zip      # 7.36 MB · 874 files (68 skills + docs)
 │   └── preview.png
 ├── golden-avenue-pro/                            # Reel #01 (layers/, scenes/, textures/, *.py)
 ├── neon-alley-pro/                               # Reel #02 (layers/, scenes/, *.py)
 ├── brick-rain-alley/                             # Reel #03 (layers/, scenes/, *.py)
 └── LICENSE
 ```
+
+</details>
+
+---
+
+<div align="center">
+  <sub>MIT License &middot; Reels by <a href="https://www.instagram.com/sheru_cat_bhai/">@sheru_cat_bhai</a> &middot; <a href="https://pdfpage.tools/3d/">3D Asset Vault</a> &middot; <a href="https://pdfpage.tools/3d/starter-pack/">Starter Pack</a></sub>
+</div>
