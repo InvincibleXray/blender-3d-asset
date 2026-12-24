@@ -2,10 +2,14 @@
 
 A complete, rigged, procedural **V10 Supercar** built step-by-step across **22 cumulative stages (`00a` → `00v`)** using Python + Blender 5.3 Cycles.
 
-- **Standalone Complete Car (`.blend`, `106.3 MB`):** [Download `bianco-rosso_00v.blend`](https://github.com/InvincibleXray/blender-3d-asset/releases/download/bianco-rosso-v1/bianco-rosso_00v.blend) *(All 5 textures packed — zero pink missing shaders)*
-- **Full 22-Stage + Python Source Pack (`.zip`):** [Download `bianco-rosso-full-pack.zip`](https://github.com/InvincibleXray/blender-3d-asset/releases/download/bianco-rosso-v1/bianco-rosso-full-pack.zip) *(All `00a–00v` `.blend` files, Python scripts, build `assets/`, and bonus browser test-drive `sim/`)*
-- **1-Click Web Vault:** [pdfpage.tools/3d/](https://pdfpage.tools/3d/)
-- **Reels & Updates:** [@sheru_cat_bhai](https://www.instagram.com/sheru_cat_bhai/)
+### Downloads (Fast GitHub Release CDN)
+
+| Package | Size | Contents | Download |
+| --- | --- | --- | --- |
+| **Complete Car (`.blend`)** | `106.3 MB` | Standalone ready-to-open `bianco-rosso_00v.blend` (all 5 textures packed, zero pink shaders) | [**Download `bianco-rosso_00v.blend`**](https://github.com/InvincibleXray/blender-3d-asset/releases/download/bianco-rosso-v1/bianco-rosso_00v.blend) |
+| **Full 22-Stage + Python Pack (`.zip`)** | `451.8 MB` | All 22 stage `.blend` files (`00a–00v`), all Python scripts, build `assets/`, README & bonus `sim/` web drive | [**Download `bianco-rosso-full-pack.zip`**](https://github.com/InvincibleXray/blender-3d-asset/releases/download/bianco-rosso-v1/bianco-rosso-full-pack.zip) |
+
+- **1-Click Web Vault:** [pdfpage.tools/3d/](https://pdfpage.tools/3d/) &bull; **Release Page:** [bianco-rosso-v1](https://github.com/InvincibleXray/blender-3d-asset/releases/tag/bianco-rosso-v1) &bull; **Reels:** [@sheru_cat_bhai](https://www.instagram.com/sheru_cat_bhai/)
 
 | X-Ray / Final Tunnel | Exploded 831-Part Assembly |
 | :---: | :---: |
