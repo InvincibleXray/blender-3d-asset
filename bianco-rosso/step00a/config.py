@@ -1,0 +1,13 @@
+"""Step 00A. Distances in millimetres except camera framing, in metres."""
+LENGTH, WIDTH, HEIGHT = 4520, 1933, 1165
+WHEELBASE = 2620
+FRONT_OVERHANG = 1040  # inferred, +/- a few cm
+REAR_OVERHANG = LENGTH - WHEELBASE - FRONT_OVERHANG
+AXLES = (FRONT_OVERHANG, FRONT_OVERHANG + WHEELBASE)
+TRACKS = (1668, 1620)
+TYRES = ((245, 30, 20), (305, 30, 20))
+RADII = tuple(w*a/100 + 12.7*d for w,a,d in TYRES)
+SIDE_SPAN = 5.42
+SAMPLES = 10
+STUDIO_POWER = 1.0
+

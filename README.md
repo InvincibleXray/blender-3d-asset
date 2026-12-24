@@ -2,7 +2,7 @@
 
 # Blender 3D Reels &amp; AI Starter Pack
 
-**Procedural Blender 5.3 city scenes built stage-by-stage (`l01` &rarr; `l08`) with Python and AI workflows.**
+**Procedural Blender 5.3 supercar &amp; city scenes built stage-by-stage with Python, packed textures, and AI workflows.**
 
 <p>
   <a href="https://pdfpage.tools/3d/"><img src="https://img.shields.io/badge/Web_Vault-pdfpage.tools%2F3d-0f172a?style=for-the-badge" alt="Open Web Vault" /></a>
@@ -13,7 +13,8 @@
 <p>
   <sub>
     Blender 5.3+ &middot; <a href="LICENSE">MIT License</a> &nbsp;|&nbsp;
-    <a href="#3d-scene-gallery">3D Scene Gallery</a> &middot;
+    <a href="#flagship-drop--bianco-rosso-v10-supercar">Flagship Supercar</a> &middot;
+    <a href="#3d-city-scenes">3D City Scenes</a> &middot;
     <a href="#ai-starter-pack">AI Starter Pack</a> &middot;
     <a href="#quick-start">Quick Start</a>
   </sub>
@@ -23,7 +24,35 @@
 
 ---
 
-## 3D Scene Gallery
+## Flagship Drop &middot; Bianco Rosso V10 Supercar
+
+<table>
+  <tr>
+    <td width="44%" align="center" valign="top">
+      <a href="bianco-rosso/">
+        <img src="bianco-rosso/preview.jpg" width="165" alt="Bianco Rosso V10 Supercar X-Ray final render" />
+      </a>
+      &nbsp;
+      <a href="bianco-rosso/">
+        <img src="bianco-rosso/exploded.jpg" width="165" alt="Bianco Rosso V10 Supercar exploded 831 parts render" />
+      </a>
+    </td>
+    <td valign="top">
+      <h3>Bianco Rosso &mdash; Procedural V10 Supercar</h3>
+      <p><strong>831 parts</strong> &middot; <strong>5.95M triangles</strong> &middot; <strong>22 cumulative stages (<code>00a&rarr;00v</code>)</strong> &middot; Rigged running V10, doors, suspension, lights, live cluster &amp; space frame.</p>
+      <p><sub>All 5 external textures packed inside <code>.blend</code> (zero missing pink shaders). Heavy files are hosted on GitHub Releases for fast CDN download.</sub></p>
+      <p>
+        <a href="https://github.com/InvincibleXray/blender-3d-asset/releases/download/bianco-rosso-v1/bianco-rosso_00v.blend"><strong>Download Complete Car (<code>.blend</code> &middot; 106.3 MB)</strong></a><br />
+        <a href="https://github.com/InvincibleXray/blender-3d-asset/releases/download/bianco-rosso-v1/bianco-rosso-full-pack.zip"><strong>Download Full 22-Stage + Python ZIP (451.8 MB)</strong></a><br />
+        <sub><a href="bianco-rosso/">Browse Build Notes, <code>CAR_Control</code> Rig &amp; Python Scripts &rarr;</a></sub>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 3D City Scenes
 
 Each standalone `.blend` opens cleanly in **Blender 5.3+** with packed assets (zero pink textures). Open any scene directory for individual progressive stage files (`l00`/`l01` &rarr; `l07`/`l08`) and Python scripts.
 
@@ -75,7 +104,7 @@ Each standalone `.blend` opens cleanly in **Blender 5.3+** with packed assets (z
 </table>
 
 <details>
-  <summary><strong>Scene breakdown, stage scripts &amp; build entrypoints</strong></summary>
+  <summary><strong>City scene breakdown, stage scripts &amp; build entrypoints</strong></summary>
   <br />
 
 | Scene | Entrypoints | Stage Scripts (`layers/`) | `.blend` Stages (`scenes/`) | Notes |
@@ -125,14 +154,16 @@ Everything required to build an 8-stage `9:16` Blender transformation reel insid
 ## Quick Start
 
 1. **Open any standalone `.blend`** in **Blender 5.3+** (all external images and height maps are packed).
-2. **Switch viewport shading:** Press `Z` &rarr; **Material Preview** or **Rendered**, and press `Numpad 0` for the `9:16` Reel camera.
+2. **Switch viewport shading:** Press `Z` &rarr; **Material Preview** or **Rendered**.
+   - For **Bianco Rosso**, select `CAR_Control` &rarr; **Custom Properties** to animate the V10, doors, lights, and suspension.
+   - For **city scenes**, press `Numpad 0` for the `9:16` Reel camera.
 3. **Prefer web downloads?** Use the ad-free 1-click download hub at **[pdfpage.tools/3d](https://pdfpage.tools/3d/)**.
 
 <details>
   <summary><strong>CLI stage rebuild commands &amp; repository layout</strong></summary>
   <br />
 
-Rebuild any layer cleanly from Blender headless CLI (`--factory-startup`):
+Rebuild any city layer cleanly from Blender headless CLI (`--factory-startup`):
 
 ```bash
 blender -b --factory-startup -P golden-avenue-pro/scene.py -- --layer 8 --t 24.5 --preview
@@ -142,6 +173,7 @@ blender -b --factory-startup -P brick-rain-alley/scene.py -- --layer 7 --t 18.0 
 
 ```text
 blender-3d-asset/
+├── bianco-rosso/                                 # Flagship V10 Supercar (README, previews, Python scripts; heavy .blend & ZIP on Releases)
 ├── starter-pack/
 │   ├── Antigravity_3D_Reels_Beginner_Guide.pdf   # 1.52 MB · 8-page illustrated guide
 │   ├── Blender_Skills_GitHub_Repos.pdf           # 50.4 KB · clickable repo directory
